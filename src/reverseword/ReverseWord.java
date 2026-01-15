@@ -16,6 +16,8 @@ public class ReverseWord {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        
+        final String phrase = "hi git";
         System.out.println("Rayyan Javed");
         
         Scanner scan = new Scanner(System.in);
